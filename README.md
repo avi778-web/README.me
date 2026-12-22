@@ -66,9 +66,6 @@
 
 <br/>
 
-<div align="center">
-  <img width="1416" height="283" alt="Contribution Graph" src="https://github.com/user-attachments/assets/d722ff63-391e-416c-a50e-94a313fcd105" />
-</div>
 
 <!-- Animated Footer Wave -->
 <div align="center">
