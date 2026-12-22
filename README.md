@@ -1,7 +1,8 @@
 <div align="center">
 
 <!-- Animated Neon Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:22d3ee&height=175&section=header&text=Suraj%20Pal%20(Avi%20Pal)&fontSize=42&fontColor=ffffff&animation=twinkling&desc=Builder%20%C2%B7%20Full-Stack%20Dev%20%C2%B7%20AI%20%26%20IoT%20%7C%20Delhi%2C%20India&descAlignY=66&descSize=16" alt="Animated Header Banner" />
+<img src="<img width="1416" height="283" alt="image" src="https://github.com/user-attachments/assets/a150f8af-315d-43ad-8463-94d7395399cb" />
+" alt="Animated Header Banner" />
 
 <!-- Animated Typing Subtitle -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=780&lines=Shipping+Live+Web+%26+AI+Products;SK+Graphics+%C2%B7+Homely+Bite+%C2%B7+Labzeck;ESP32+%26+MicroPython+Hardware+Experiments" alt="Typing Animation" />
