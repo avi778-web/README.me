@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Neon Header Banner -->
-<img src="<img width="1416" height="283" alt="image" src="https://github.com/user-attachments/assets/a150f8af-315d-43ad-8463-94d7395399cb" />
+<img  width="1416" height="283" alt="image" src="https://github.com/user-attachments/assets/a150f8af-315d-43ad-8463-94d7395399cb" />
 " alt="Animated Header Banner" />
 
 <!-- Animated Typing Subtitle -->
