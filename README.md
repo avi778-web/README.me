@@ -1,8 +1,7 @@
 <div align="center">
 
 <!-- Animated Neon Header Banner -->
-<img  width="1416" height="283" alt="image" src="https://github.com/user-attachments/assets/a150f8af-315d-43ad-8463-94d7395399cb" />
-" alt="Animated Header Banner" />
+<img width="1416" height="283" alt="Suraj Pal Animated Header Banner" src="https://github.com/user-attachments/assets/a150f8af-315d-43ad-8463-94d7395399cb" />
 
 <!-- Animated Typing Subtitle -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=900&color=22D3EE&center=true&vCenter=true&width=780&lines=Shipping+Live+Web+%26+AI+Products;SK+Graphics+%C2%B7+Homely+Bite+%C2%B7+Labzeck;ESP32+%26+MicroPython+Hardware+Experiments" alt="Typing Animation" />
@@ -68,8 +67,10 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=avi778-web&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+  <img width="1416" height="283" alt="Contribution Graph" src="https://github.com/user-attachments/assets/d722ff63-391e-416c-a50e-94a313fcd105" />
 </div>
 
 <!-- Animated Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0284c7,100:0f172a&height=120&section=footer" alt="Footer Wave" />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0284c7,100:0f172a&height=120&section=footer" alt="Footer Wave" />
+</div>
